@@ -1,0 +1,9 @@
+book_id,title,author,available
+AZ001,Ali and Nino,Kurban Said,True
+AZ002,The Book of Dede Korkut,Anonymous,True
+AZ003,Leyli and Majnun,Nizami Ganjavi,True
+AZ004,The Dead,Jalil Mammadguluzadeh,True
+INT001,Pride and Prejudice,Jane Austen,True
+INT002,1984,George Orwell,True
+INT003,The Little Prince,Antoine de Saint-Exupery,True
+INT004,The Hobbit,J. R. R. Tolkien,True
